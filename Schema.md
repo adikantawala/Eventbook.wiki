@@ -24,7 +24,6 @@ column name     | data type | details
 `creator_id `     | integer   | not null, indexed, foreign key
 `location `       | string    | not null
 `description `    | text      | not null
-`price `          | string    | not null
 `category_id `    | integer   | not null, indexed, foreign key
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
@@ -57,6 +56,7 @@ column name     | data type | details
 `purchaser_id ` | integer   | not null, indexed, foreign key
 `event_id `     | integer   | not null, indexed, foreign key
 `quantity `     | integer   | not null
+`price `        | string    | not null
 `created_at`    | datetime  | not null
 `updated_at`    | datetime  | not null
 *	purchaser_id is user_id
