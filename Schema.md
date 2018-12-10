@@ -12,8 +12,8 @@ column name     | data type | details
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
 
-* index on username, unique: true
-* index on session_token, unique: true
+* index on `username`, unique: true
+* index on `session_token`, unique: true
 
 ## Events
 
@@ -27,9 +27,8 @@ column name     | data type | details
 `category_id `    | integer   | not null, indexed, foreign key
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
-*	creator_id references users
-*	index on creator_id
-*	price was made as string because it could be “free”
+*	`creator_id` references users
+*	index on `creator_id`
 *	index created on category_id since its a foreign key
 
 
@@ -59,16 +58,17 @@ column name     | data type | details
 `price `        | string    | not null
 `created_at`    | datetime  | not null
 `updated_at`    | datetime  | not null
-*	purchaser_id is user_id
-*	purchaser_id is indexed
-*	event_id is indexed  
+*	`purchaser_id` is a user
+*	`purchaser_id` is indexed
+*	`event_id` is indexed  
+*	price was made as string because it could be “free”
 
 ## Category
 
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
-`name `         |  string   | not null
+`name `         | string    | not null
 `description `  | string    | not null
 `created_at`    | datetime  | not null
 `updated_at`    | datetime  | not null
