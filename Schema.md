@@ -3,7 +3,6 @@
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`username`        | string    | not null, indexed, unique
 `first name`      | string    | not null
 `last name`       | string    | not null
 `email`           | string    | not null, indexed, unique
@@ -12,8 +11,9 @@ column name     | data type | details
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
 
-* index on `username`, unique: true
 * index on `session_token`, unique: true
+* index on `password_digest`, unique: true
+* index on `email`, unique: true
 
 ## Events
 
@@ -42,8 +42,8 @@ column name     | data type | details
 `created_at`    | datetime  | not null
 `updated_at`    | datetime  | not null
 
-*	user_id references users
-*	event_id references event
+*	`user_id` references users
+*	`event_id` references event
 *	index on [:event_id, :user_id], unique: true
 
 
@@ -61,7 +61,7 @@ column name     | data type | details
 *	`purchaser_id` is a user
 *	`purchaser_id` is indexed
 *	`event_id` is indexed  
-*	price was made as string because it could be “free”
+*	`price` was made as string because it could be “free”
 
 ## Category
 
