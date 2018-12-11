@@ -1,4 +1,6 @@
-Eventbrite Design Documents
+Welcome to the Eventbrite-clone wiki!
+
+# Eventbrite Design Documents
 
 + [Schema](schema)
 + [Sample State](sample-state)
