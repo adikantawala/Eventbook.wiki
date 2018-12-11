@@ -1,9 +1,9 @@
 Components: 
-* Root 
-  * App 
-    * NavBar
+* `Root`
+  * `App`
+    * `NavBar`
     * Main component
-    * Footer
+    * `Footer`
 
 The following routes, defined in App, will render components between NavBar and Footer:
 (Need help with this. Not really sure what I am doing with the routes)
