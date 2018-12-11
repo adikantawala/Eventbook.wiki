@@ -1,35 +1,37 @@
 ```js
 {
   entities: {
-    Events: {
+    events: {
       1: {
         id: 1,
-        event_date: Mon Jun 02 12:02:39 -0700 2018,
+        eventDate: Mon Jun 02 12:02:39 -0700 2018,
+        creatorId: 1
         location: San Francisco,
+        title: "Cool SF Party",
         description: "Really fun party with cool people",
-        category_id: 1
+        categoryId: 1
       }
     },
     users: {
       1: {
         id: 1,
-        first_name: "demo",
-        last_name: "user",
+        firstName: "demo",
+        lastName: "user",
         email: "demo@user.com",
       }
     },
-    Likes: {
+    likes: {
       1: {
         id: 1,
-        user_id: 1,
-        event_id: 1,
+        userId: 1,
+        eventId: 1,
       }
     },
     tickets: {
       1: {
         id: 1,
-        purchaser_id: 1,
-        event_id: 1,
+        purchaserId: 1,
+        eventId: 1,
         quantity: 2,
         price: "free"
       }
@@ -49,7 +51,7 @@
   errors: {
     login: ["Incorrect username/password combination"],
     signup: ["email can't be blank", "first name can't be blank", "last name can't be blank"],
-    EventForm: ["Location is required", "title is required"],
+    eventForm: ["Location is required", "title is required"],
   },
   session: { currentUserId: 1 }
 }
