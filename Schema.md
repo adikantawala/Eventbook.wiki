@@ -15,7 +15,7 @@ column name     | data type | details
 * index on `password_digest`, unique: true
 * index on `email`, unique: true
 
-## `Events`
+## `events`
 
 column name     | data type | details
 ----------------|-----------|-----------------------
@@ -33,7 +33,7 @@ column name     | data type | details
 *	index created on category_id since its a foreign key
 
 
-## `Likes (Bookmarks)`
+## `likes (bookmarks)`
 
 column name     | data type | details
 ----------------|-----------|-----------------------
@@ -48,7 +48,7 @@ column name     | data type | details
 *	index on [:event_id, :user_id], unique: true
 
 
-## `Tickets`
+## `tickets`
 
 column name     | data type | details
 ----------------|-----------|-----------------------
@@ -63,7 +63,7 @@ column name     | data type | details
 *	`purchaser_id` is indexed
 *	`event_id` is indexed  
 
-## `Category`
+## `category`
 
 column name     | data type | details
 ----------------|-----------|-----------------------
