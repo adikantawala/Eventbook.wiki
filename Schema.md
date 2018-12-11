@@ -3,8 +3,8 @@
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`first name`      | string    | not null
-`last name`       | string    | not null
+`first_name`      | string    | not null
+`last_name`       | string    | not null
 `email`           | string    | not null, indexed, unique
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
@@ -53,8 +53,8 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
 `purchaser_id ` | integer   | not null, indexed, foreign key
-`event_id `     | integer   | not null, indexed, foreign key
-`quantity `     | integer   | not null
+`event_id`     | integer   | not null, indexed, foreign key
+`quantity`     | integer   | not null
 `price`        | string    | not null
 `created_at`    | datetime  | not null
 `updated_at`    | datetime  | not null
