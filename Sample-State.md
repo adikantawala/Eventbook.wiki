@@ -6,8 +6,7 @@
         id: 1,
         event_date: Mon Jun 02 12:02:39 -0700 2018,
         location: San Francisco,
-        description: "Really fun party with cool people"
-        price: "Free"
+        description: "Really fun party with cool people",
         category_id: 1
       }
     },
