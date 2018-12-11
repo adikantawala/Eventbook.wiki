@@ -55,7 +55,7 @@ column name     | data type | details
 `purchaser_id ` | integer   | not null, indexed, foreign key
 `event_id `     | integer   | not null, indexed, foreign key
 `quantity `     | integer   | not null
-`price `        | string    | not null
+`price`        | string    | not null
 `created_at`    | datetime  | not null
 `updated_at`    | datetime  | not null
 *	`purchaser_id` is a user
