@@ -4,31 +4,31 @@
 # API EndPoints
 
 ## users
-* GET /api/user/id - returns user information
-* POST /api/users - lets user sign up
-* PATCH /api/users/:id/edit - lets user edit information
-* DELETE /api/users/:id - delete account
+* `GET /api/user/id` - returns user information
+* `POST /api/users` - lets user sign up
+* `PATCH /api/users/:id/edit` - lets user edit information
+* `DELETE /api/users/:id` - delete account
 
 ## events
-* GET /api/events - returns list of all events
-* GET /api/events/:id - shows specific event
-* POST /api/events - create events
-* PATCH /api/events/:id - edit specific event
-* DELETE /api/events/:id - delete specific event
+* `GET /api/events` - returns list of all events
+* `GET /api/events/:id` - shows specific event
+* `POST /api/events` - create events
+* `PATCH /api/events/:id` - edit specific event
+* `DELETE /api/events/:id` - delete specific event
 
 ##Likes/Bookmark
-* GET /api/users/:userId/bookmark - show all bookmarked events 
-* DELETE /api/users/:userId/bookmark - unbookmark an event
+* `GET /api/users/:userId/bookmark` - show all bookmarked events 
+* `DELETE /api/users/:userId/bookmark` - unbookmark an event
 
 ## tickets
-* GET /api/users/:userId/tickets - all tickets user has 
-* GET /api/users/:userId/tickets/:id - one specific ticket order user has
-* DELETE /api/users/:userId/tickets/:id - delete ticket order
+* `GET /api/users/:userId/tickets` - all tickets user has 
+* `GET /api/users/:userId/tickets/:id` - one specific ticket order user has
+* `DELETE /api/users/:userId/tickets/:id` - delete ticket order
 
 ## categories
-* GET /api/categories - list of categories
-* GET /api/categories/:id - show category
+* `GET /api/categories` - list of categories
+* `GET /api/categories/:id` - show category
 
 ## session
-* POST /api/session - login
-* DELETE /api/session - logout
+* `POST /api/session` - login
+* `DELETE /api/session` - logout
