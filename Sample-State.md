@@ -33,7 +33,7 @@
         purchaserId: 1,
         eventId: 1,
         quantity: 2,
-        price: "free"
+        price: 10.00
       }
     },
     category: {
