@@ -15,7 +15,7 @@ column name     | data type | details
 * index on `password_digest`, unique: true
 * index on `email`, unique: true
 
-## Events
+## `Events`
 
 column name     | data type | details
 ----------------|-----------|-----------------------
@@ -32,7 +32,7 @@ column name     | data type | details
 *	index created on category_id since its a foreign key
 
 
-## Likes (Bookmarks)
+## `Likes (Bookmarks)`
 
 column name     | data type | details
 ----------------|-----------|-----------------------
@@ -47,7 +47,7 @@ column name     | data type | details
 *	index on [:event_id, :user_id], unique: true
 
 
-## Tickets
+## `Tickets`
 
 column name     | data type | details
 ----------------|-----------|-----------------------
@@ -63,7 +63,7 @@ column name     | data type | details
 *	`event_id` is indexed  
 *	`price` was made as string because it could be “free”
 
-## Category
+## `Category`
 
 column name     | data type | details
 ----------------|-----------|-----------------------
