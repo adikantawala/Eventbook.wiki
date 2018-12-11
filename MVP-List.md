@@ -7,16 +7,19 @@ Eventbrite-clone, is a ticketing application that allows users to publicly share
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (purchasing tickets and creating events)
 
-## 3. Events (12/14/2018, 2 days)
+## 3. Events - CRUD (12/14/2018, 2 days) 
 * Logged in users can create events
 * User can see events on home page and click to view additional event details
+* Users can update events they created
+* Users can delete events they created
 * Adequate styling 
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-## 4. Registration / Tickets (12/16/2018, 2 days)
+## 4. Registration / Tickets - CRUD (12/16/2018, 2 days)
 * Users must be logged in to purchase tickets 
-* Tickets are added to users profile in tickets section 
+* Tickets are added to users profile in tickets section and can be viewed by users
+* Users can delete tickets they purchased
 * Adequate styling 
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
