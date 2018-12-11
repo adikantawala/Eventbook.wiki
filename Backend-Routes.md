@@ -17,13 +17,13 @@
 * `DELETE /api/events/:id` - delete specific event
 
 ##Likes/Bookmark
-* `GET /api/users/:userId/bookmark` - show all bookmarked events 
-* `DELETE /api/users/:userId/bookmark` - unbookmark an event
+* `GET /api/users/:user_id/bookmark` - show all bookmarked events 
+* `DELETE /api/users/:user_id/bookmark` - unbookmark an event
 
 ## tickets
-* `GET /api/users/:userId/tickets` - all tickets user has 
-* `GET /api/users/:userId/tickets/:id` - one specific ticket order user has
-* `DELETE /api/users/:userId/tickets/:id` - delete ticket order
+* `GET /api/users/:user_id/tickets` - all tickets user has 
+* `GET /api/users/:user_id/tickets/:id` - one specific ticket order user has
+* `DELETE /api/users/:user_id/tickets/:id` - delete ticket order
 
 ## categories
 * `GET /api/categories` - list of categories
