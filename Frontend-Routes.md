@@ -16,7 +16,7 @@ The following routes, defined in App, will render components between NavBar and 
   * `SessionForm`
 * `/category/:categoryId` - browse by category
 * `/users/:userId` - user profile page
-  * ProfileComponent
+  * `ProfileComponent`
 * `/events/new` - create a event
   * `EventForm`
 * `/events/:eventId` - event show
