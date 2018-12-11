@@ -1,5 +1,5 @@
 # HTML 
-* GET `GET /` `StaticPagesController#root`
+* `GET /` `StaticPagesController#root`
 
 # API EndPoints
 
