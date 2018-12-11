@@ -4,7 +4,7 @@
 # API EndPoints
 
 ## users
-* `GET /api/user/id` - returns user information
+* `GET /api/user/:id` - returns user information
 * `POST /api/users` - lets user sign up
 * `PATCH /api/users/:id/edit` - lets user edit information
 * `DELETE /api/users/:id` - delete account
