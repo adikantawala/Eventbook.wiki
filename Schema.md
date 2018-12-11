@@ -23,6 +23,7 @@ column name     | data type | details
 `event_date `     | datetime  | not null
 `creator_id `     | integer   | not null, indexed, foreign key
 `location `       | string    | not null
+`title `          | string    | not null
 `description `    | text      | not null
 `category_id `    | integer   | not null, indexed, foreign key
 `created_at`      | datetime  | not null
