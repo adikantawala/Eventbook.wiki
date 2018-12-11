@@ -4,9 +4,9 @@
     events: {
       1: {
         id: 1,
-        eventDate: Mon Jun 02 12:02:39 -0700 2018,
+        eventDate: "Mon Jun 02 12:02:39 -0700 2018",
         creatorId: 1
-        location: San Francisco,
+        location: "San Francisco",
         title: "Cool SF Party",
         description: "Really fun party with cool people",
         categoryId: 1
