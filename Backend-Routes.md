@@ -16,9 +16,9 @@
 * `PATCH /api/events/:id` - edit specific event
 * `DELETE /api/events/:id` - delete specific event
 
-## likes/Bookmark
-* `GET /api/users/:user_id/bookmark` - show all bookmarked events 
-* `DELETE /api/users/:user_id/bookmark` - unbookmark an event
+## likes
+* `GET /api/users/:user_id/like` - show all liked events 
+* `DELETE /api/users/:user_id/like` - unlike an event
 
 ## tickets
 * `GET /api/users/:user_id/tickets` - all tickets user has 
