@@ -33,7 +33,7 @@ column name     | data type | details
 *	index created on category_id since its a foreign key
 
 
-## `likes (bookmarks)`
+## `likes`
 
 column name     | data type | details
 ----------------|-----------|-----------------------
