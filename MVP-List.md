@@ -30,8 +30,8 @@ Eventbrite-clone, is a ticketing application that allows users to publicly share
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-## 6. Bookmark events(12/20/2018, 2 days)
-* Logged in users can 'heart' and bookmark events
+## 6. Like events(12/20/2018, 2 days)
+* Logged in users can 'heart' and like events
 * Events are displayed in the saved events area on user's profile
 * Adequate styling 
 * Smooth, bug-free navigation
