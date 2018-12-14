@@ -1,4 +1,5 @@
-Welcome to the Eventbrite-clone wiki!
+Welcome to Eventbook, an Eventbrite clone.
+
 ## Live Demo 
 + [Live Demo](live-demo)
 
