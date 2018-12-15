@@ -1,7 +1,7 @@
 Welcome to Eventbook, an Eventbrite clone.
 
 ## Live Demo 
-+ [Live Demo](live-demo)
++ [Live Demo](https://event--book.herokuapp.com)
 
 ## Eventbrite Design Documents
 
